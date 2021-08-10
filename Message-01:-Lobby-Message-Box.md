@@ -1,6 +1,6 @@
 # Message 01: Lobby Message Box
 
-Direction: server -> client\
+Direction: server → client\
 Versions: all\
 Size: Depends on the size of the lobby message. FIXME: determine exact size (seems to need null terminator and rounding up to 4)
 
