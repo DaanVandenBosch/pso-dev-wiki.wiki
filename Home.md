@@ -2,6 +2,10 @@
 
 This wiki is meant to be a complete reverse engineered technical specification for the Phantasy Star Online games. Everyone is encouraged to correct errors and add new information.
 
+## Contribute
+
+Please create an issue to request becoming a collaborator.
+
 ## Other Documentation
 
   * [https://github.com/bogglez/Ninja-Lib/tree/master/documentation]()
