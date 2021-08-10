@@ -6,20 +6,20 @@ Size: Depends on the size of the lobby message. FIXME: determine exact size (see
 
 ```c
 struct gc_lobby_msg_box {
-    uint8_t hdr_type; // = 0x01
-    uint8_t hdr_flags;
+    uint8_t  hdr_type; // = 0x01
+    uint8_t  hdr_flags;
     uint16_t hdr_size;
     uint32_t unused;
     uint32_t serial_number;
-    char8_t message[0];
+    char8_t  message[0];
 };
 ```
 
 ```c
 struct pc_lobby_msg_box {
     uint16_t hdr_size;
-    uint8_t hdr_type; // = 0x01
-    uint8_t hdr_flags;
+    uint8_t  hdr_type; // = 0x01
+    uint8_t  hdr_flags;
     uint32_t unused;
     uint32_t serial_number;
     char16_t message[0];
